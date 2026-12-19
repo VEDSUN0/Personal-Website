@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { articles, posts } from './content.ts'
+import { articles } from './content.ts'
 
 function IndexPage({ title, children }: { title: string; children: React.ReactNode }) {
   useEffect(() => {
@@ -13,20 +13,6 @@ function IndexPage({ title, children }: { title: string; children: React.ReactNo
       <p className="body-copy index-sub"></p>
       <div className="index-grid">{children}</div>
     </div>
-  )
-}
-
-export function BlogPage() {
-  return (
-    <IndexPage title="Blog">
-      {posts.map((p, i) => (
-        <a key={i} className="index-card blog-card" href={p.href || '#'}>
-          <span className="blog-date">{p.date}</span>
-          <span className="disp blog-title">{p.title}</span>
-          <p className="blog-summary">{p.summary}</p>
-        </a>
-      ))}
-    </IndexPage>
   )
 }
 

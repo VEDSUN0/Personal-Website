@@ -1,12 +1,11 @@
 import { useEffect, useRef } from 'react'
-import { about, articles, current, lastUpdated, links, posts, projects } from './content.ts'
+import { about, articles, current, lastUpdated, links, projects } from './content.ts'
 
 const nav = [
   { href: '#about', label: 'About' },
   { href: '#projects', label: 'Projects' },
   { href: '#current', label: 'Current' },
   { href: '/articles', label: 'Articles' },
-  { href: '/blog', label: 'Blog' },
   { href: '#untitled', label: 'Untitled', muted: true },
 ]
 
@@ -97,7 +96,7 @@ export default function Home() {
       <main>
         <section id="about" className="reveal">
           <h2 className="disp hero">Hi, I'm Vedant.</h2>
-          <p className="body-copy lede">Data Science student at UCF. Interested in statistics, AI, data, and math.</p>
+          <p className="body-copy lede">Interested in statistics, AI, data, and math.</p>
           <hr className="hr about-rule" />
           <span className="kick">About</span>
           <p className="body-copy about-body">{about}</p>
@@ -135,15 +134,6 @@ export default function Home() {
           <h3 className="disp">Reading &amp; links.</h3>
           <Bullets items={articles.slice(0, 2).map((a) => a.title)} />
           <a className="lnk see-all" href="/articles">See all articles →</a>
-        </section>
-
-        <hr className="hr" />
-
-        <section id="blog" className="reveal">
-          <span className="kick">Blog</span>
-          <h3 className="disp">Writing, as it comes.</h3>
-          <Bullets items={posts.slice(0, 2).map((p) => p.title)} />
-          <a className="lnk see-all" href="/blog">See all posts →</a>
         </section>
 
         <hr className="hr" />
