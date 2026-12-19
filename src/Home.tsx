@@ -97,7 +97,7 @@ export default function Home() {
       <main>
         <section id="about" className="reveal">
           <h2 className="disp hero">Hi, I'm Vedant.</h2>
-          <p className="body-copy lede">Data Science student at UCF. Interested in statistics, data and math.</p>
+          <p className="body-copy lede">Data Science student at UCF. Interested in statistics, AI, data, and math.</p>
           <hr className="hr about-rule" />
           <span className="kick">About</span>
           <p className="body-copy about-body">{about}</p>
